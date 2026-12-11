@@ -38,8 +38,9 @@ Bot desenvolvido para o desafio da DIO **"Construindo um ChatbotFit no Telegram 
 ## 5. Gerar credenciais e rodar o projeto
 1. Ative a YouTube Data API no [Google Cloud Console](https://console.developers.google.com/start/api?id=youtube) e salve a chave em `configs/youtube.json` no formato `{"key": "SUA_CHAVE_AQUI"}` (também ignorado no Git).
 2. Clone o repositório e instale as dependências:
-   ```bash
-   git clone SEU_LINK_DO_REPOSITORIO
+   git clone [https://github.com/carlosvictor/dio-live-coding-chatbot.git](https://github.com/carlosvictor/dio-live-coding-chatbot.git)
+   cd dio-live-coding-chatbot
+   npm install
    cd dio-live-coding-chatbot
    npm install
    ```
