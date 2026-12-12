@@ -16,7 +16,7 @@ const TelegramBot = require('node-telegram-bot-api');
 const dialogflow = require('./dialogflow');
 const youtube = require('./youtube');
 
-const token = '9237838295:AAEDvSGS-KB_sSWjQ2Ag05wfGz-xGw_UErQ';
+const token = 'AQUI VAI UM TOKEN GERADO PARA O PROJETO';
 const bot = new TelegramBot(token, { polling: true });
 
 bot.on('message', async (msg) => {
